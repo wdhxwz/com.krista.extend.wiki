@@ -7,5 +7,7 @@
 
 `
 53a56d5486 qtp1003307628-17 INFO  2018-08-07 14:29:43,357 com.krista.extend.spring.aop.ControllerLogAop.doBefore(ControllerLogAop.java:60) request：/index.do,ip:172.27.18.11,data：{"model":{}},times=56ms
+
+
 53a56d5486 qtp1003307628-17 INFO  2018-08-07 14:29:43,410 com.krista.extend.spring.aop.ControllerLogAop.doAfter(ControllerLogAop.java:88) response cost timemillis(ms)：52,data:"go"
 `
